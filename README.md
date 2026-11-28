@@ -2,11 +2,11 @@
 
 **Principal Bioinformatics Engineer at [Jonah Ventures](https://jonahventures.com) · Founder of [Full Stack Ecoinformatics](https://fullstackeco.com) · PhD, Stanford**
 
-I build software for science and conservation: data pipelines, cloud infrastructure, and polished web applications that turn complex scientific data into tools people can understand, trust, and use. I bring a field ecologist's judgment and a production engineer's standards to every system I build.
+I build software for science and conservation: data pipelines, cloud infrastructure, and web applications that turn complex scientific data into actionable information people can understand and trust. I bring a field ecologist's judgment, a molecular biologist's precision, and a production engineer's standards to every system I design.
 
-At **Jonah Ventures**, I build the bioinformatics behind environmental DNA (eDNA) monitoring: cloud pipelines that turn raw sequencing reads into species detections, with every taxonomic call traceable to the evidence behind it.
+At **Jonah Ventures**, I build the bioinformatics behind environmental DNA (eDNA) monitoring: cloud pipelines that turn raw DNA sequencing data into species detections, with every taxonomic call traceable to the evidence behind it.
 
-Through **Full Stack Ecoinformatics**, my independent practice, I design and build data systems and web applications for research institutions and conservation programs, with projects supporting the Smithsonian Institution, the U.S. Geological Survey, and threatened species recovery planning in Hawaiʻi.
+Through **Full Stack Ecoinformatics**, my independent practice, I design and build data systems and web applications for research institutions and conservation programs. My active work supports threatened and endangered species recovery planning in Hawaiʻi in collaboration with land managers at the Hawaiʻi Division of Forestry and Wildlife and researchers at the U.S. Geological Survey.
 
 ## Selected work
 
@@ -30,4 +30,4 @@ A terminal interface for real-time monitoring and control of Oxford Nanopore seq
 
 ## Background
 
-I started in the field: years of conservation work in Hawaiʻi, from Hakalau Forest National Wildlife Refuge to a six-month deployment in the Northwestern Hawaiian Islands. That led to a PhD at Stanford in microbial community ecology, a postdoc at Oregon State, and then to Jonah Ventures, where my work grew from computational biology into full-stack software and cloud infrastructure, and eventually to founding Full Stack Ecoinformatics. I build tools for scientists because I've been one.
+I started in the field: years of conservation work in Hawaiʻi, from Hakalau Forest National Wildlife Refuge to a six-month deployment in the Northwestern Hawaiian Islands. That led to a PhD at Stanford in microbial community ecology, a postdoc at Oregon State, and then to Jonah Ventures, where my work grew from computational biology into full-stack software development and cloud infrastructure, and eventually to founding Full Stack Ecoinformatics. I build tools for scientists because I've been one.
